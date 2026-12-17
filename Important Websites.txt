@@ -1,0 +1,13 @@
+1) Accessdata-FTK-Imager = https://accessdata-ftk-imager.software.informer.com/3.1/
+
+2) Dumpit = https://toolwar.com/tools/dumpit
+
+3) Autopsy = https://www.autopsy.com/download/
+
+4) Eventlogxp = https://eventlogxp.com/
+
+5) Procmon = https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
+
+6) Process-Explorer = https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer
+
+7) Nirsoft = https://www.nirsoft.net/utils/computer_activity_view.html
